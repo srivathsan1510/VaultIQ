@@ -1,34 +1,49 @@
 
 # VaultIQ
 
-Secure Enterprise AI Knowledge Platform
+### Secure Enterprise AI Knowledge Platform
 
 VaultIQ is an enterprise-inspired knowledge management
-platform designed to provide secure, citation-grounded
-AI retrieval across organisational documents.
+platform designed for secure, citation-grounded AI
+retrieval across organisational documents.
 
 ## Project Status
 
-Currently under active development.
+Active development — Phase 2, version 0.2.0.
 
-## Implemented
+## Implemented Features
 
-- React and TypeScript frontend
-- FastAPI REST backend
-- Backend health monitoring
-- Interactive API documentation
-- Automated API endpoint tests
+- Responsive enterprise frontend
+- Professional landing page
+- Demonstration workspace session
+- React Router navigation
+- Reusable UI components and shared layouts
+- Live FastAPI backend health monitoring
+- AI chat interface in demonstration mode
+- Local PDF selection and metadata preview
+- Drag-and-drop file selection
+- Document filtering and removal
+- Analytics interface
+- Role-based permission design
+- Audit log interface
+- Persistent local appearance preferences
+- Custom 404 page and application branding
+- Automated backend API tests
 
 ## Planned Features
 
-- Document ingestion and processing
-- Retrieval-Augmented Generation (RAG)
-- Hybrid semantic and keyword search
-- Role-based access control
-- Citation-grounded AI responses
-- Audit logging
-- Retrieval evaluation and monitoring
-- Docker deployment
+- PostgreSQL database integration
+- Secure authentication and JWT tokens
+- Backend role-based access control
+- PDF ingestion and text extraction
+- Document chunking and local embeddings
+- Qdrant vector search
+- Hybrid keyword and semantic retrieval
+- Reranking and citation-grounded AI responses
+- Conversation persistence
+- Server-side audit logging
+- RAG evaluation and performance benchmarking
+- Docker deployment and CI/CD
 
 ## Technology Stack
 
@@ -37,7 +52,10 @@ Currently under active development.
 - React
 - TypeScript
 - Vite
+- React Router
 - Tailwind CSS
+- CSS design system
+- Lucide icons
 
 ### Backend
 
@@ -45,6 +63,17 @@ Currently under active development.
 - FastAPI
 - Uvicorn
 - Pytest
+
+## Architecture
+
+React Frontend
+    |
+    | HTTP / JSON
+    |
+FastAPI Backend
+
+Additional database, retrieval and AI services
+will be introduced in subsequent phases.
 
 ## Local Development
 
@@ -62,9 +91,41 @@ Currently under active development.
     npm install
     npm run dev
 
-## API Documentation
+Create frontend/.env with:
 
-http://127.0.0.1:8000/docs
+    VITE_API_URL=http://127.0.0.1:8000
+
+## Application URLs
+
+- Frontend: http://localhost:5173
+- Backend: http://127.0.0.1:8000
+- API documentation: http://127.0.0.1:8000/docs
+
+## Testing
+
+Backend:
+
+    cd backend
+    python -m pytest -v
+
+Frontend:
+
+    cd frontend
+    npm run build
+
+## Current Limitations
+
+The current workspace uses a demonstration session,
+not secure authentication.
+
+Document selection displays temporary metadata only.
+Files are not uploaded, stored or indexed.
+
+The AI assistant displays development notices rather
+than generated answers.
+
+Analytics, access control and audit logs are interface
+previews awaiting backend implementation.
 
 ## Author
 
@@ -75,4 +136,5 @@ GitHub: https://github.com/srivathsan1510
 ## Disclaimer
 
 VaultIQ is an independent educational portfolio project.
-It is not affiliated with any enterprise or financial institution.
+It is not affiliated with any enterprise or financial
+institution.
